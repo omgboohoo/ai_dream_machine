@@ -1,0 +1,4 @@
+flask
+ollama
+qdrant-client
+flask-socketio
